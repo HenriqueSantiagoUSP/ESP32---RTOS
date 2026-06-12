@@ -1,0 +1,7 @@
+# Artefatos de build do ESP-IDF
+build/
+sdkconfig.old
+managed_components/
+
+# Configuração local da IDE
+.vscode/
